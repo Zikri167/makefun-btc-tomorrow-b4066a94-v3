@@ -1,10 +1,11 @@
 import os
 
 ENTRY = (
-    "Wednesday BTC squeezes through $48,767 after the 19:00Z FOMC print and reaches "
-    "$50,254 by the close, because the 25bp hike is 82.6% priced and crowded shorts "
-    "cover once the dot plot lands softer than positioning fears. A 4-hour close "
-    "below $46,191 invalidates the call."
+    "Wednesday BTC breaks $46,191 after the 19:00Z FOMC print, slides through "
+    "$45,868, and closes at $44,455, because a hawkish dot plot forces leveraged "
+    "longs built under the $48,254 lower high to unwind into a bid left thin by "
+    "last week's washout. An hourly close above $48,254 before the print "
+    "invalidates the call."
 )
 
 
